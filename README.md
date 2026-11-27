@@ -1,6 +1,10 @@
 <div align="center"> 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=gnaslobve.visitor-badge&left_text=T%E2%80%9D%E2%80%9DT&left_color=%23AAA3B8&right_color=%23FFF9D4" alt="visitor badge" /> 
-</div><p align="center">
+
+<img src="https://visitor-badge.laobi.icu/badge?page_id=gnaslobve.visitor-badge&left_text=%E1%93%80%E1%86%BD%E1%93%82&left_color=%23AAA3B8&right_color=%23FFF9D4" alt="visitor badge" /> 
+
+</div>
+
+<p align="center">
    
 
 <br>
